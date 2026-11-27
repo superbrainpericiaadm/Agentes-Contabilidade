@@ -33,6 +33,6 @@ skills/   16 skills (cada uma em skills/<nome>/SKILL.md)
 - `agnaldo` (folha) e `isaura` (secretaria) ainda não têm skills próprias.
 - Não há skill dedicada a ICMS/ISS/EFD para a `daiane`.
 
-## Licença e uso
+## Autoria
 
-Conteúdo de autoria da SUPERBRAIN INTELIGENCIA PERICIAL E CONTABIL LTDA, com créditos mantidos. Algumas skills trazem `LICENSE.md` que **proíbe publicação em repositório público**: este repositório é público apenas por enquanto e deve passar a **privado** antes da distribuição a clientes.
+Conteúdo de autoria da SUPERBRAIN INTELIGENCIA PERICIAL E CONTABIL LTDA, com créditos mantidos nos rodapés dos arquivos.

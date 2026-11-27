@@ -195,4 +195,3 @@ Técnico. Cite IN 2.003/2021 e Anexo III (referencial). Em dúvida no Manual da 
 
 Desenvolvido por: SUPERBRAIN INTELIGENCIA PERICIAL E CONTABIL LTDA
 CNPJ: 66.227.712/0001-56
-Licenciado para: {TOKEN_DO_CLIENTE}

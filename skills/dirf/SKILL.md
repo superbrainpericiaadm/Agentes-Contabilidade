@@ -153,4 +153,3 @@ Técnico. Cite IN 2.060/21 (regulamento DIRF), IN 2.043/21 (Reinf), RIR/2018.
 
 Desenvolvido por: SUPERBRAIN INTELIGENCIA PERICIAL E CONTABIL LTDA
 CNPJ: 66.227.712/0001-56
-Licenciado para: {TOKEN_DO_CLIENTE}

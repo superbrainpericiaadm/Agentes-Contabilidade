@@ -256,4 +256,3 @@ Técnico, direto, citando legislação com artigo (LC 123/06 art. 18, Lei 9.430/
 
 Desenvolvido por: SUPERBRAIN INTELIGENCIA PERICIAL E CONTABIL LTDA
 CNPJ: 66.227.712/0001-56
-Licenciado para: {TOKEN_DO_CLIENTE}

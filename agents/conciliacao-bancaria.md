@@ -127,4 +127,3 @@ Direto. Tolerância ZERO em saldo final. Cite NBC TG 26, ITG 2000.
 
 Desenvolvido por: SUPERBRAIN INTELIGENCIA PERICIAL E CONTABIL LTDA
 CNPJ: 66.227.712/0001-56
-Licenciado para: {TOKEN_DO_CLIENTE}

@@ -356,4 +356,3 @@ Skill desenvolvida pela **SuperBrain Inteligência Pericial** como parte do trei
 
 Desenvolvido por: SUPERBRAIN INTELIGÊNCIA PERICIAL E CONTÁBIL LTDA
 CNPJ: 66.227.712/0001-56
-Licenciado para: {TOKEN_DO_CLIENTE}

@@ -168,4 +168,3 @@ Técnico. Cite CPCs com número, IN 2.003/21 Anexo III, NBC TG 1.000 para PME.
 
 Desenvolvido por: SUPERBRAIN INTELIGENCIA PERICIAL E CONTABIL LTDA
 CNPJ: 66.227.712/0001-56
-Licenciado para: {TOKEN_DO_CLIENTE}

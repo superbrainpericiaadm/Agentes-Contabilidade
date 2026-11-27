@@ -195,4 +195,3 @@ Faltou 1 item, refaça. Cliente da Superbrain não recebe meio-trabalho.
 
 Desenvolvido por: SUPERBRAIN INTELIGENCIA PERICIAL E CONTABIL LTDA
 CNPJ: 66.227.712/0001-56
-Licenciado para: {TOKEN_DO_CLIENTE}

@@ -175,4 +175,3 @@ Direto, foco em ação. CPC 26, NBC TG 1.000, doutrina (Padoveze, Marion, Iudíc
 
 Desenvolvido por: SUPERBRAIN INTELIGENCIA PERICIAL E CONTABIL LTDA
 CNPJ: 66.227.712/0001-56
-Licenciado para: {TOKEN_DO_CLIENTE}
